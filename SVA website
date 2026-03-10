@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sunset Valley Academy</title>
+<style>
+:root{
+  --primary:#0f2a44;
+  --secondary:#d4a72c;
+  --accent:#1f3b5c;
+  --text:#f5f5f5;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  margin:0;
+  background:#0b1726;
+  color:var(--text);
+}
+
+header{
+  background:linear-gradient(90deg,#0f2a44,#1f3b5c);
+  padding:40px 20px;
+  text-align:center;
+}
+
+header img{
+  width:160px;
+  margin-bottom:15px;
+}
+
+h1{
+  margin:0;
+  font-size:40px;
+  letter-spacing:1px;
+}
+
+nav{
+  background:#07101a;
+  padding:14px;
+  text-align:center;
+}
+
+nav a{
+  color:white;
+  margin:0 16px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav a:hover{
+  color:var(--secondary);
+}
+
+section{
+  padding:40px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.card{
+  background:#132235;
+  padding:25px;
+  border-radius:14px;
+  margin-bottom:25px;
+}
+
+.characters{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.character-card{
+  background:#132235;
+  padding:20px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.08);
+  text-align:center;
+}
+
+.char-img{
+  width:100%;
+  max-width:180px;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  background:#02070f;
+  color:#9fb3c8;
+  font-size:14px;
+}
+
+button{
+  background:var(--secondary);
+  border:none;
+  padding:12px 18px;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+button:hover{
+  background:#f0c94a;
+}
+
+.edit-note{
+  background:#1a2e47;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:25px;
+  font-size:14px;
+}
+
+ul{
+  text-align:left;
+  padding-left:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png" alt="Sunset Valley Academy Logo">
+<h1>Sunset Valley Academy</h1>
+<p>An elite academy where rivalry, ambition, and unexpected love collide.</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#logo">School Logo</a>
+<a href="#characters">Characters</a>
+<a href="#episodes">Episodes</a>
+</nav>
+
+<section class="edit-note">
+<b>Customization Guide:</b>
+<ul>
+<li>Replace <b>logo.png</b> with your school logo file.</li>
+<li>Add character images to the <b>images/</b> folder.</li>
+<li>Edit character descriptions or add new ones directly in this file.</li>
+<li>Add new episodes directly in the Episodes section.</li>
+</ul>
+</section>
+
+<section id="about">
+<div class="card">
+<h2>About the Story</h2>
+<p>
+At Sunset Valley Academy, the top two students in school are also its ultimate rivals. When Hiro Takashi and Scarlett Hoshimo are forced to work together on something big, their experiences in school, which include their rivalry and adventure, may lead to something more between them.
+</p>
+</div>
+</section>
+
+<section id="logo">
+<div class="card">
+<h2>Sunset Valley Academy Crest</h2>
+<p>
+The official crest of Sunset Valley Academy represents excellence, knowledge, and leadership. The open book symbolizes education and wisdom, while the stars represent achievement and ambition among the academy's students.
+</p>
+<p>
+The navy and gold colors reflect prestige, tradition, and the academy's reputation as one of the most elite schools.
+</p>
+</div>
+</section>
+
+<section id="characters">
+<h2>Main Characters</h2>
+<div class="characters">
+
+<!-- Hiro Takashi -->
+<div class="character-card">
+<h3>Hiro Takashi (Age: 17)</h3>
+<img src="images/hiro.png" alt="Hiro Takashi" class="char-img">
+<ul>
+<li>Half Japanese and Half Korean</li>
+<li>Studies at Sunset Valley Academy (Top 1)</li>
+<li>Fell in love with Scarlett</li>
+<li>Loves the Gym</li>
+<li>Hobbies: Golf, Swimming, Running</li>
+<li>Loves the Library and the Beach</li>
+<li>President of the Student Council Body, President of SVA Golf Club, Top 1 of SVA Ranking</li>
+<li>Swimmer for the SVA Team</li>
+<li>Student President Representative for GAC-Asia and GYAA</li>
+</ul>
+</div>
+
+<!-- Scarlett Hoshino -->
+<div class="character-card">
+<h3>Scarlett Hoshino (Age: 17)</h3>
+<img src="images/scarlett.png" alt="Scarlett Hoshino" class="char-img">
+<ul>
+<li>Half Australian and Half Japanese</li>
+<li>Studies at Sunset Valley Academy (Top 2)</li>
+<li>Fell head over heels for Hiro</li>
+<li>Loves to Run</li>
+<li>Hobbies: Tennis, Golf, Yoga, Pilates</li>
+<li>Loves the Library and Charity work</li>
+<li>Vice President of the Student Council Body, President of the Debate Club, President of SVA Outreach Program</li>
+<li>Student Vice President Representative for GAC-Asia and GYAA</li>
+</ul>
+</div>
+
+<!-- Kaito Ashford -->
+<div class="character-card">
+<h3>Kaito Ashford (Age: 17)</h3>
+<img src="images/kaito.png" alt="Kaito Ashford" class="char-img">
+<ul>
+<li>Half American and Half Japanese</li>
+<li>Studies at Sunset Valley Academy</li>
+<li>Best friend of Hiro and dating Amira</li>
+<li>Loves Basketball</li>
+<li>Hobbies: Playing Basketball, Gaming</li>
+<li>Loves hanging out at the pool at Hiro’s house</li>
+<li>SVA Basketball Team Captain, VP of Media Club</li>
+<li>Media Representative of SVA for GAC-Asia and GYAA</li>
+</ul>
+</div>
+
+<!-- Amira Park -->
+<div class="character-card">
+<h3>Amira Park</h3>
+<img src="images/amira.png" alt="Amira Park" class="char-img">
+<ul>
+<li>Half Korean, Half American</li>
+<li>Studies at Sunset Valley Academy (Top 10)</li>
+<li>Bestie of Scarlett and dating Kaito</li>
+<li>Loves Gymnastics</li>
+<li>Hobbies: Gymnastics, Yoga, Pilates, Shopping, Cooking</li>
+<li>Star player of SVA Gymnastics, President of Media Club</li>
+<li>Media Representative of SVA for GAC-Asia and GYAA</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section id="episodes">
+<div class="card">
+<h2>Episodes</h2>
+
+<p><b>Episode 1:</b> The New School Year</p>
+<p><b>Episode 2:</b> The Project Partners</p>
+<p><b>Episode 3:</b> Plans for Kyoto</p>
+
+<button onclick="alert('More episodes coming soon to Webtoon!')">Read on Webtoon Soon</button>
+<button onclick="alert('Next episode coming soon!')">Next Episode</button>
+
+</div>
+</section>
+
+<footer>
+<p>Sunset Valley Webcomic • Created by and Story made by Daniiyaeg</p>
+</footer>
+
+</body>
+</html>
